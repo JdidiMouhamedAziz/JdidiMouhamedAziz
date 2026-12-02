@@ -268,14 +268,14 @@ gitGraph
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=MouhamedAzizJdidi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MouhamedAzizJdidi&layout=donut&theme=tokyonight&hide_border=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=JdidiMouhamedAziz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JdidiMouhamedAziz&layout=donut&theme=tokyonight&hide_border=true)
 
-![Streak](https://streak-stats.demolab.com/?user=MouhamedAzizJdidi&theme=tokyonight&hide_border=true)
+![Streak](https://streak-stats.demolab.com/?user=JdidiMouhamedAziz&theme=tokyonight&hide_border=true)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MouhamedAzizJdidi&theme=tokyo-night&hide_border=true&area=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JdidiMouhamedAziz&theme=tokyo-night&hide_border=true&area=true)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=MouhamedAzizJdidi&theme=tokyonight&no-frame=true&row=1&column=7)
+![Trophies](https://github-profile-trophy.vercel.app/?username=JdidiMouhamedAziz&theme=tokyonight&no-frame=true&row=1&column=7)
 
 </div>
 
