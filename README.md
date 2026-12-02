@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=00D4AA&center=true&vCenter=true&width=760&height=55&lines=%3E+Booting+developer.exe...;%3E+Loading+Next.js+%2B+Django+%2B+GraphQL...;%3E+Payments+module%3A+Stripe+%26+Konnect+%E2%9C%85;%3E+Containers+ready%3A+docker-compose+up+%F0%9F%90%B3;%3E+Side+quest+unlocked%3A+relocate+abroad+%F0%9F%8C%8D)](https://git.io/typing-svg)
 
-![Views](https://komarev.com/ghpvc/?username=Mouhamed Aziz Jdidi&label=Players%20visited&color=00d4aa&style=for-the-badge)
+![Views](https://komarev.com/ghpvc/?username=MouhamedAzizJdidi&label=Players%20visited&color=00d4aa&style=for-the-badge)
 ![Origin](https://img.shields.io/badge/Origin-Ariana,_Tunisia_🇹🇳-203a43?style=for-the-badge)
 ![Quest](https://img.shields.io/badge/Active_quest-Find_a_dev_team_abroad_🌍-00d4aa?style=for-the-badge)
 
@@ -34,7 +34,7 @@
 
 | | |
 |---|---|
-| 🏷️ **Name** | Mouhamed Aziz Jdidi |
+| 🏷️ **Name** | MouhamedAzizJdidi |
 | 🛡️ **Class** | Code Artificer (Full-Stack) |
 | 🌍 **Home town** | Ariana, Tunisia 🇹🇳 |
 | 🎓 **Guild** | ITEAM University (Engineering, 2025 → now) |
@@ -259,9 +259,9 @@ gitGraph
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mouhamed Aziz Jdidi/Mouhamed Aziz Jdidi/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mouhamed Aziz Jdidi/Mouhamed Aziz Jdidi/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Mouhamed Aziz Jdidi/Mouhamed Aziz Jdidi/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MouhamedAzizJdidi/MouhamedAzizJdidi/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MouhamedAzizJdidi/MouhamedAzizJdidi/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/MouhamedAzizJdidi/MouhamedAzizJdidi/output/github-snake.svg" />
 </picture>
 
 </div>
@@ -272,14 +272,14 @@ gitGraph
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Mouhamed Aziz Jdidi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mouhamed Aziz Jdidi&layout=donut&theme=tokyonight&hide_border=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=MouhamedAzizJdidi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MouhamedAzizJdidi&layout=donut&theme=tokyonight&hide_border=true)
 
-![Streak](https://streak-stats.demolab.com/?user=Mouhamed Aziz Jdidi&theme=tokyonight&hide_border=true)
+![Streak](https://streak-stats.demolab.com/?user=MouhamedAzizJdidi&theme=tokyonight&hide_border=true)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Mouhamed Aziz Jdidi&theme=tokyo-night&hide_border=true&area=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MouhamedAzizJdidi&theme=tokyo-night&hide_border=true&area=true)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Mouhamed Aziz Jdidi&theme=tokyonight&no-frame=true&row=1&column=7)
+![Trophies](https://github-profile-trophy.vercel.app/?username=MouhamedAzizJdidi&theme=tokyonight&no-frame=true&row=1&column=7)
 
 </div>
 
@@ -336,7 +336,7 @@ Hidden loot: I'm always open to a good coffee chat about code. ☕
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/mouhamed-aziz-jdidi-46341a29a)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jdidimedaziz4005@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=githubpages&logoColor=white)](https://Mouhamed Aziz Jdidi.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=githubpages&logoColor=white)](https://MouhamedAzizJdidi.github.io)
 
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
