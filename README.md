@@ -34,7 +34,7 @@
 
 | | |
 |---|---|
-| 🏷️ **Name** | MouhamedAzizJdidi |
+| 🏷️ **Name** | Mouhamed Aziz Jdidi |
 | 🛡️ **Class** | Code Artificer (Full-Stack) |
 | 🌍 **Home town** | Ariana, Tunisia 🇹🇳 |
 | 🎓 **Guild** | ITEAM University (Engineering, 2025 → now) |
@@ -149,8 +149,6 @@ flowchart LR
 | 📜 **Scrolls** | Technical specifications and functional test reports |
 | 🏁 **Result** | Delivered and supported in production |
 
-[**➡️ Repo**](link) · [**🌐 Live demo**](link)
-
 ### 🗺️ Side Quests
 
 <table>
@@ -163,8 +161,6 @@ flowchart LR
 User roles, CRUD operations and reporting.
 **Difficulty:** ⭐⭐⭐
 
-[View repo](link)
-
 </td>
 <td width="50%" valign="top">
 
@@ -173,8 +169,6 @@ User roles, CRUD operations and reporting.
 
 Full web app with CRUD and a modern UI.
 **Difficulty:** ⭐⭐
-
-[View repo](link)
 
 </td>
 </tr>
@@ -187,8 +181,6 @@ Full web app with CRUD and a modern UI.
 Real-time data from external weather APIs.
 **Difficulty:** ⭐⭐
 
-[View repo](link)
-
 </td>
 <td width="50%" valign="top">
 
@@ -198,11 +190,15 @@ Real-time data from external weather APIs.
 Centralized patient data with a clean mobile UI.
 **Difficulty:** ⭐⭐⭐
 
-[View repo](link)
-
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+[**📂 Browse all my repositories →**](https://github.com/MouhamedAzizJdidi?tab=repositories)
+
+</div>
 
 ---
 
@@ -302,9 +298,9 @@ gitGraph
 
 ## 🔥 Active Quests
 
-- 🔭 **Building:** *add your current project*
-- 🌱 **Leveling up:** *e.g. TypeScript, testing, CI/CD, cloud*
-- 🎓 **Training at:** ITEAM University (Engineering)
+- 🎓 **Training at:** ITEAM University (Engineering Degree, 2025 → now)
+- 🌱 **Leveling up:** backend architecture, GraphQL APIs and Docker-based deployments
+- 🔭 **Building:** new full-stack projects with Next.js, Django and PostgreSQL
 - 🎯 **Seeking:** junior full-stack / backend roles on international teams
 - 💬 **Ask me about:** payment integrations, GraphQL, Dockerized deployments
 
@@ -334,9 +330,8 @@ Hidden loot: I'm always open to a good coffee chat about code. ☕
 
 ### 📫 Send a Raven
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/mouhamed-aziz-jdidi-46341a29a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mouhamed-aziz-jdidi-46341a29a)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jdidimedaziz4005@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=githubpages&logoColor=white)](https://MouhamedAzizJdidi.github.io)
 
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
